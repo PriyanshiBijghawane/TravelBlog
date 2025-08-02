@@ -1,0 +1,158 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+  background-color: #F4F7F6;
+  color: #2D3436;
+  line-height: 1.6;
+  animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  body {
+    font-size: 18px;
+  }
+ 
+}
+
+@media only screen and (min-width: 1024px) {
+  body {
+    font-size: 20px;
+  }
+}
+
+/* Header section */
+header {
+  background-color: #2E8B57;
+  color: #F4F7F6;
+  padding: 2rem 1rem;
+  text-align: center;
+  border-bottom: 4px solid #F39C12;
+}
+
+header h1 {
+  margin: 0.2rem 0;
+  font-size: 2.5rem;
+}
+
+/* Author & Date */
+.author {
+  font-size: 0.9rem;
+  color: #2e1e03;
+  margin-top: 0.5rem;
+}
+
+time {
+  font-style: italic;
+  color: #2e1e03;
+}
+
+/* Article styling */
+article {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.1);
+}
+
+article h2 {
+  color: #2C3E50;
+  margin-top: 1.5rem;
+}
+
+
+article img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1rem auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+}
+
+/* Comments section */
+section.comments {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+  background-color: #fefefe;
+  border-top: 2px solid #F39C12;
+  border-radius: 8px;
+}
+
+section.comments h3 {
+  color: #2C3E50;
+}
+
+.comment {
+  margin-bottom: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ddd;
+  color: #34495E;
+}
+
+
+
+/* FOOTER */
+footer {
+  background-color: #2E8B57;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+/* Image animation */
+img {
+  width: 100%;
+  max-width: 640px;
+  margin: 1rem 0;
+  border-radius: 10px;
+  border: 3px solid #2E8B57;
+  animation: fadeImg 1s ease-in-out;
+}
+
+@keyframes fadeImg {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  body {
+    padding: 0 1rem;
+  }
+
+  img {
+    max-width: 100%;
+  }
+}
